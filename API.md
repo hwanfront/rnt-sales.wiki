@@ -50,6 +50,12 @@ GET /workspaces
 body: {}
 return Workspace[]
 ```
+### workspace 조회
+```bash
+GET /workspace/:id
+body: {}
+return Workspace
+```
 ### workspace 생성
 ```bash
 POST /workspace
