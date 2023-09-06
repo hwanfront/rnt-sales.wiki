@@ -1,1 +1,1 @@
-Welcome to the rnt-sales wiki!
+[API](https://github.com/hwanfront/rnt-sales/wiki/api)
