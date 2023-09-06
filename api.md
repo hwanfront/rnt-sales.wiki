@@ -43,6 +43,7 @@ body: {}
 return 'ok';
 ```
 ---
+## workspace
 ### workspace 목록 조회
 ```bash
 GET /workspaces
@@ -68,6 +69,7 @@ body: {}
 return "Workspace 삭제 성공"
 ```
 ---
+## workspace_member
 ### workspace Member 목록 조회
 ```bash
 GET /workspaces/:workspace
@@ -93,6 +95,7 @@ body: {}
 return 'Member 수정권한 변경 완료'
 ```
 ---
+## revenue
 ### 매출 목록 조회
 ```bash
 GET /workspaces/:workspace/revenues
@@ -124,6 +127,7 @@ body: {}
 return 'ok';
 ```
 ---
+## item
 ### 항목 조회
 ```bash
 GET /workspaces/:workspace/items
