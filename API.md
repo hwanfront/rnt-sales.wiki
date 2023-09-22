@@ -78,25 +78,25 @@ return "Workspace 삭제 성공"
 ## workspace_member
 ### workspace Member 목록 조회
 ```bash
-GET /workspaces/:workspace
+GET /workspace/:workspace/member
 body: {}
 return User[]
 ```
 ### workspace Member 추가
 ```bash
-POST /workspaces/:workspace
+POST /workspace/:workspace/member
 body: { email: string }
 return 'Member 추가 성공'
 ```
 ### workspace Member 삭제
 ```bash
-DELETE /workspaces/:workspace/members/:id
+DELETE /workspace/:workspace/member/:id
 body: {}
 return 'Member 삭제 성공'
 ```
 ### workspace Member 수정권한 변경
 ```bash
-POST /workspaces/:workspace/members/:id
+POST /workspace/:workspace/member/:id
 body: {}
 return 'Member 수정권한 변경 완료'
 ```
