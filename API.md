@@ -46,13 +46,13 @@ return 'ok';
 ## workspace
 ### workspace 목록 조회
 ```bash
-GET /workspaces
+GET /workspace
 body: {}
 return Workspace[]
 ```
 ### workspace 조회
 ```bash
-GET /workspace/:id
+GET /workspace/:url
 body: {}
 return Workspace
 ```
@@ -64,13 +64,13 @@ return "Workspace 생성 성공"
 ```
 ### workspace 수정
 ```bash
-PATCH /workspace/:id
+PATCH /workspace/:url
 body: { name: string, url: string }
 return "Workspace 수정 성공"
 ```
 ### workspace 삭제
 ```bash
-DELETE /workspace/:id
+DELETE /workspace/:url
 body: {}
 return "Workspace 삭제 성공"
 ```
@@ -78,25 +78,25 @@ return "Workspace 삭제 성공"
 ## workspace_member
 ### workspace Member 목록 조회
 ```bash
-GET /workspace/:workspace/member
+GET /workspace/:url/member
 body: {}
 return User[]
 ```
 ### workspace Member 추가
 ```bash
-POST /workspace/:workspace/member
+POST /workspace/:url/member
 body: { email: string }
 return 'Member 추가 성공'
 ```
 ### workspace Member 삭제
 ```bash
-DELETE /workspace/:workspace/member/:id
+DELETE /workspace/:url/member/:id
 body: {}
 return 'Member 삭제 성공'
 ```
 ### workspace Member 수정권한 변경
 ```bash
-POST /workspace/:workspace/member/:id
+POST /workspace/:url/member/:id
 body: {}
 return 'Member 수정권한 변경 완료'
 ```
@@ -104,31 +104,31 @@ return 'Member 수정권한 변경 완료'
 ## revenue
 ### 매출 목록 조회
 ```bash
-GET /workspaces/:workspace/revenues
+GET /workspace/:url/revenues
 body: {}
 return Revenue[];
 ```
 ### 매출 조회
 ```bash
-GET /workspaces/:workspace/revenue/:id
+GET /workspace/:url/revenue/:id
 body: {}
 return Revenue;
 ```
 ### 매출 추가
 ```bash
-POST /workspaces/:workspace/revenue/
+POST /workspace/:url/revenue/
 body: { month: number, company: string, amount: number, day?: number, comment?: string, ItemId: Item }
 return 'ok';
 ```
 ### 매출 수정
 ```bash
-PATCH /workspaces/:workspace/revenue/:id
+PATCH /workspace/:url/revenue/:id
 body: { month: number, company: string, amount: number, day?: number, comment?: string, ItemId: Item }
 return 'ok';
 ```
 ### 매출 삭제
 ```bash
-DELETE /workspaces/:workspace/revenue/:id
+DELETE /workspace/:url/revenue/:id
 body: {}
 return 'ok';
 ```
@@ -136,25 +136,25 @@ return 'ok';
 ## item
 ### 항목 조회
 ```bash
-GET /workspaces/:workspace/items
+GET /workspace/:url/items
 body: {}
 return Item[];
 ```
 ### 항목 추가
 ```bash
-POST /workspaces/:workspace/item
+POST /workspace/:url/item
 body: { name: string }
 return 'ok;
 ```
 ### 항목 수정
 ```bash
-GET /workspaces/:workspace/item/:id
+GET /workspace/:url/item/:id
 body: { name: string }
 return 'ok';
 ```
 ### 항목 삭제
 ```bash
-GET /workspaces/:workspace/item/:id
+GET /workspace/:url/item/:id
 body: {}
 return 'ok';
 ```
